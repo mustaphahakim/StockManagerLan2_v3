@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "CndI/+mmNGg=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\IEP EULMA\\Desktop\\StockManagerLan2_v3\\src\\StockManager.Data\\StockManager.Data.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\IEP EULMA\\Desktop\\StockManagerLan2_v3\\.nuget\\packages\\system.configuration.configurationmanager\\8.0.0\\system.configuration.configurationmanager.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

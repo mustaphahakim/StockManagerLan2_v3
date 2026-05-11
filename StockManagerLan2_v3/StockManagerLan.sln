@@ -1,0 +1,48 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StockManager.Common", "src\StockManager.Common\StockManager.Common.csproj", "{4A119A56-5D86-474D-B41A-13218BC4357D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StockManager.Models", "src\StockManager.Models\StockManager.Models.csproj", "{864A602D-2378-4E71-AD11-F73D7E7D58A5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StockManager.Data", "src\StockManager.Data\StockManager.Data.csproj", "{81630D34-E94C-4821-B313-6E4C6AFA4F0B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StockManager.Business", "src\StockManager.Business\StockManager.Business.csproj", "{BA0FD9A9-464C-421A-BEFC-208E8E8E8D26}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StockManager.Server.Service", "src\StockManager.Server.Service\StockManager.Server.Service.csproj", "{9A3AA75D-E57B-4E97-9F2B-80F5CBC7B83A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StockManager.Client.WinForms", "src\StockManager.Client.WinForms\StockManager.Client.WinForms.csproj", "{8DB8C0FF-8BFA-40F7-BD17-2EA7744D7D53}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4A119A56-5D86-474D-B41A-13218BC4357D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4A119A56-5D86-474D-B41A-13218BC4357D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4A119A56-5D86-474D-B41A-13218BC4357D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4A119A56-5D86-474D-B41A-13218BC4357D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{864A602D-2378-4E71-AD11-F73D7E7D58A5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{864A602D-2378-4E71-AD11-F73D7E7D58A5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{864A602D-2378-4E71-AD11-F73D7E7D58A5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{864A602D-2378-4E71-AD11-F73D7E7D58A5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{81630D34-E94C-4821-B313-6E4C6AFA4F0B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{81630D34-E94C-4821-B313-6E4C6AFA4F0B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{81630D34-E94C-4821-B313-6E4C6AFA4F0B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{81630D34-E94C-4821-B313-6E4C6AFA4F0B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BA0FD9A9-464C-421A-BEFC-208E8E8E8D26}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BA0FD9A9-464C-421A-BEFC-208E8E8E8D26}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BA0FD9A9-464C-421A-BEFC-208E8E8E8D26}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BA0FD9A9-464C-421A-BEFC-208E8E8E8D26}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9A3AA75D-E57B-4E97-9F2B-80F5CBC7B83A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9A3AA75D-E57B-4E97-9F2B-80F5CBC7B83A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9A3AA75D-E57B-4E97-9F2B-80F5CBC7B83A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9A3AA75D-E57B-4E97-9F2B-80F5CBC7B83A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8DB8C0FF-8BFA-40F7-BD17-2EA7744D7D53}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8DB8C0FF-8BFA-40F7-BD17-2EA7744D7D53}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8DB8C0FF-8BFA-40F7-BD17-2EA7744D7D53}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8DB8C0FF-8BFA-40F7-BD17-2EA7744D7D53}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

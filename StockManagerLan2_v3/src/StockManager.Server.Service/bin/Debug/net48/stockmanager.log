@@ -1,0 +1,111 @@
+﻿2026-05-11 08:23:41.883 [INFO] [SERVER] [T1] Loaded settings from config file 'C:\Users\IEP EULMA\Desktop\StockManagerLan2_v3\src\StockManager.Server.Service\bin\Debug\net48\StockManager.Server.Service.exe.Config'. Listen=http://+:8090/ DatabaseServer=DESKTOP-9HOEMV3\SQLEXPRESS DatabaseName=StockManagerLanDb DatabaseUser=stockapp
+2026-05-11 08:23:41.977 [INFO] [SERVER] [T1] Starting web host.
+2026-05-11 08:23:42.211 [INFO] [SQL] [T1] Opening SQL connection with connection string: Server=DESKTOP-9HOEMV3\SQLEXPRESS;Database=StockManagerLanDb;User ID=stockapp;Password=***;Integrated Security=False;MultipleActiveResultSets=False;Persist Security Info=False;Connect Timeout=15;Encrypt=False;TrustServerCertificate=True;
+2026-05-11 08:23:42.320 [INFO] [SQL] [T1] SQL connection opened successfully.
+2026-05-11 08:23:42.461 [INFO] [SERVER] [T1] Web host started successfully.
+2026-05-11 08:24:51.973 [INFO] [LOGIN] [T4] Login attempt for username 'admin'.
+2026-05-11 08:24:52.004 [INFO] [SQL] [T4] Opening SQL connection with connection string: Server=DESKTOP-9HOEMV3\SQLEXPRESS;Database=StockManagerLanDb;User ID=stockapp;Password=***;Integrated Security=False;MultipleActiveResultSets=False;Persist Security Info=False;Connect Timeout=15;Encrypt=False;TrustServerCertificate=True;
+2026-05-11 08:24:52.004 [INFO] [SQL] [T4] SQL connection opened successfully.
+2026-05-11 08:24:52.082 [INFO] [LOGIN] [T4] Login succeeded for username 'admin'.
+2026-05-11 08:24:52.363 [INFO] [SQL] [T4] Opening SQL connection with connection string: Server=DESKTOP-9HOEMV3\SQLEXPRESS;Database=StockManagerLanDb;User ID=stockapp;Password=***;Integrated Security=False;MultipleActiveResultSets=False;Persist Security Info=False;Connect Timeout=15;Encrypt=False;TrustServerCertificate=True;
+2026-05-11 08:24:52.363 [INFO] [SQL] [T4] SQL connection opened successfully.
+2026-05-11 08:24:52.363 [INFO] [SQL] [T4] Opening SQL connection with connection string: Server=DESKTOP-9HOEMV3\SQLEXPRESS;Database=StockManagerLanDb;User ID=stockapp;Password=***;Integrated Security=False;MultipleActiveResultSets=False;Persist Security Info=False;Connect Timeout=15;Encrypt=False;TrustServerCertificate=True;
+2026-05-11 08:24:52.363 [INFO] [SQL] [T4] SQL connection opened successfully.
+2026-05-11 08:24:52.473 [INFO] [SQL] [T4] Opening SQL connection with connection string: Server=DESKTOP-9HOEMV3\SQLEXPRESS;Database=StockManagerLanDb;User ID=stockapp;Password=***;Integrated Security=False;MultipleActiveResultSets=False;Persist Security Info=False;Connect Timeout=15;Encrypt=False;TrustServerCertificate=True;
+2026-05-11 08:24:52.473 [INFO] [SQL] [T4] SQL connection opened successfully.
+2026-05-11 08:24:52.582 [INFO] [SQL] [T4] Opening SQL connection with connection string: Server=DESKTOP-9HOEMV3\SQLEXPRESS;Database=StockManagerLanDb;User ID=stockapp;Password=***;Integrated Security=False;MultipleActiveResultSets=False;Persist Security Info=False;Connect Timeout=15;Encrypt=False;TrustServerCertificate=True;
+2026-05-11 08:24:52.598 [INFO] [SQL] [T4] SQL connection opened successfully.
+2026-05-11 08:24:52.660 [INFO] [SQL] [T4] Opening SQL connection with connection string: Server=DESKTOP-9HOEMV3\SQLEXPRESS;Database=StockManagerLanDb;User ID=stockapp;Password=***;Integrated Security=False;MultipleActiveResultSets=False;Persist Security Info=False;Connect Timeout=15;Encrypt=False;TrustServerCertificate=True;
+2026-05-11 08:24:52.660 [INFO] [SQL] [T4] SQL connection opened successfully.
+2026-05-11 08:24:52.691 [INFO] [SQL] [T4] Opening SQL connection with connection string: Server=DESKTOP-9HOEMV3\SQLEXPRESS;Database=StockManagerLanDb;User ID=stockapp;Password=***;Integrated Security=False;MultipleActiveResultSets=False;Persist Security Info=False;Connect Timeout=15;Encrypt=False;TrustServerCertificate=True;
+2026-05-11 08:24:52.691 [INFO] [SQL] [T4] SQL connection opened successfully.
+2026-05-11 08:24:52.691 [INFO] [SQL] [T9] Opening SQL connection with connection string: Server=DESKTOP-9HOEMV3\SQLEXPRESS;Database=StockManagerLanDb;User ID=stockapp;Password=***;Integrated Security=False;MultipleActiveResultSets=False;Persist Security Info=False;Connect Timeout=15;Encrypt=False;TrustServerCertificate=True;
+2026-05-11 08:24:52.691 [INFO] [SQL] [T9] SQL connection opened successfully.
+2026-05-11 08:24:52.707 [INFO] [SQL] [T9] Opening SQL connection with connection string: Server=DESKTOP-9HOEMV3\SQLEXPRESS;Database=StockManagerLanDb;User ID=stockapp;Password=***;Integrated Security=False;MultipleActiveResultSets=False;Persist Security Info=False;Connect Timeout=15;Encrypt=False;TrustServerCertificate=True;
+2026-05-11 08:24:52.707 [INFO] [SQL] [T9] SQL connection opened successfully.
+2026-05-11 08:25:02.428 [INFO] [SQL] [T9] Opening SQL connection with connection string: Server=DESKTOP-9HOEMV3\SQLEXPRESS;Database=StockManagerLanDb;User ID=stockapp;Password=***;Integrated Security=False;MultipleActiveResultSets=False;Persist Security Info=False;Connect Timeout=15;Encrypt=False;TrustServerCertificate=True;
+2026-05-11 08:25:02.428 [INFO] [SQL] [T9] SQL connection opened successfully.
+2026-05-11 08:25:09.428 [INFO] [SQL] [T9] Opening SQL connection with connection string: Server=DESKTOP-9HOEMV3\SQLEXPRESS;Database=StockManagerLanDb;User ID=stockapp;Password=***;Integrated Security=False;MultipleActiveResultSets=False;Persist Security Info=False;Connect Timeout=15;Encrypt=False;TrustServerCertificate=True;
+2026-05-11 08:25:09.428 [INFO] [SQL] [T9] SQL connection opened successfully.
+2026-05-11 08:25:29.433 [INFO] [SQL] [T10] Opening SQL connection with connection string: Server=DESKTOP-9HOEMV3\SQLEXPRESS;Database=StockManagerLanDb;User ID=stockapp;Password=***;Integrated Security=False;MultipleActiveResultSets=False;Persist Security Info=False;Connect Timeout=15;Encrypt=False;TrustServerCertificate=True;
+2026-05-11 08:25:29.433 [INFO] [SQL] [T10] SQL connection opened successfully.
+2026-05-11 08:25:58.722 [INFO] [SQL] [T8] Opening SQL connection with connection string: Server=DESKTOP-9HOEMV3\SQLEXPRESS;Database=StockManagerLanDb;User ID=stockapp;Password=***;Integrated Security=False;MultipleActiveResultSets=False;Persist Security Info=False;Connect Timeout=15;Encrypt=False;TrustServerCertificate=True;
+2026-05-11 08:25:58.722 [INFO] [SQL] [T8] SQL connection opened successfully.
+2026-05-11 08:26:24.497 [INFO] [SQL] [T7] Opening SQL connection with connection string: Server=DESKTOP-9HOEMV3\SQLEXPRESS;Database=StockManagerLanDb;User ID=stockapp;Password=***;Integrated Security=False;MultipleActiveResultSets=False;Persist Security Info=False;Connect Timeout=15;Encrypt=False;TrustServerCertificate=True;
+2026-05-11 08:26:24.497 [INFO] [SQL] [T7] SQL connection opened successfully.
+2026-05-11 08:26:29.489 [INFO] [SQL] [T7] Opening SQL connection with connection string: Server=DESKTOP-9HOEMV3\SQLEXPRESS;Database=StockManagerLanDb;User ID=stockapp;Password=***;Integrated Security=False;MultipleActiveResultSets=False;Persist Security Info=False;Connect Timeout=15;Encrypt=False;TrustServerCertificate=True;
+2026-05-11 08:26:29.489 [INFO] [SQL] [T7] SQL connection opened successfully.
+2026-05-11 08:26:57.853 [INFO] [SQL] [T7] Opening SQL connection with connection string: Server=DESKTOP-9HOEMV3\SQLEXPRESS;Database=StockManagerLanDb;User ID=stockapp;Password=***;Integrated Security=False;MultipleActiveResultSets=False;Persist Security Info=False;Connect Timeout=15;Encrypt=False;TrustServerCertificate=True;
+2026-05-11 08:26:57.853 [INFO] [SQL] [T7] SQL connection opened successfully.
+2026-05-11 08:32:21.147 [INFO] [SQL] [T7] Opening SQL connection with connection string: Server=DESKTOP-9HOEMV3\SQLEXPRESS;Database=StockManagerLanDb;User ID=stockapp;Password=***;Integrated Security=False;MultipleActiveResultSets=False;Persist Security Info=False;Connect Timeout=15;Encrypt=False;TrustServerCertificate=True;
+2026-05-11 08:32:21.147 [INFO] [SQL] [T7] SQL connection opened successfully.
+2026-05-11 09:01:32.002 [INFO] [LOGIN] [T14] Login attempt for username 'admin'.
+2026-05-11 09:01:32.002 [INFO] [SQL] [T14] Opening SQL connection with connection string: Server=DESKTOP-9HOEMV3\SQLEXPRESS;Database=StockManagerLanDb;User ID=stockapp;Password=***;Integrated Security=False;MultipleActiveResultSets=False;Persist Security Info=False;Connect Timeout=15;Encrypt=False;TrustServerCertificate=True;
+2026-05-11 09:01:32.064 [INFO] [SQL] [T14] SQL connection opened successfully.
+2026-05-11 09:01:32.158 [INFO] [LOGIN] [T14] Login succeeded for username 'admin'.
+2026-05-11 09:01:32.393 [INFO] [SQL] [T14] Opening SQL connection with connection string: Server=DESKTOP-9HOEMV3\SQLEXPRESS;Database=StockManagerLanDb;User ID=stockapp;Password=***;Integrated Security=False;MultipleActiveResultSets=False;Persist Security Info=False;Connect Timeout=15;Encrypt=False;TrustServerCertificate=True;
+2026-05-11 09:01:32.393 [INFO] [SQL] [T14] SQL connection opened successfully.
+2026-05-11 09:01:32.393 [INFO] [SQL] [T14] Opening SQL connection with connection string: Server=DESKTOP-9HOEMV3\SQLEXPRESS;Database=StockManagerLanDb;User ID=stockapp;Password=***;Integrated Security=False;MultipleActiveResultSets=False;Persist Security Info=False;Connect Timeout=15;Encrypt=False;TrustServerCertificate=True;
+2026-05-11 09:01:32.393 [INFO] [SQL] [T14] SQL connection opened successfully.
+2026-05-11 09:01:32.502 [INFO] [SQL] [T14] Opening SQL connection with connection string: Server=DESKTOP-9HOEMV3\SQLEXPRESS;Database=StockManagerLanDb;User ID=stockapp;Password=***;Integrated Security=False;MultipleActiveResultSets=False;Persist Security Info=False;Connect Timeout=15;Encrypt=False;TrustServerCertificate=True;
+2026-05-11 09:01:32.502 [INFO] [SQL] [T14] SQL connection opened successfully.
+2026-05-11 09:01:32.596 [INFO] [SQL] [T14] Opening SQL connection with connection string: Server=DESKTOP-9HOEMV3\SQLEXPRESS;Database=StockManagerLanDb;User ID=stockapp;Password=***;Integrated Security=False;MultipleActiveResultSets=False;Persist Security Info=False;Connect Timeout=15;Encrypt=False;TrustServerCertificate=True;
+2026-05-11 09:01:32.596 [INFO] [SQL] [T14] SQL connection opened successfully.
+2026-05-11 09:01:32.627 [INFO] [SQL] [T17] Opening SQL connection with connection string: Server=DESKTOP-9HOEMV3\SQLEXPRESS;Database=StockManagerLanDb;User ID=stockapp;Password=***;Integrated Security=False;MultipleActiveResultSets=False;Persist Security Info=False;Connect Timeout=15;Encrypt=False;TrustServerCertificate=True;
+2026-05-11 09:01:32.627 [INFO] [SQL] [T17] SQL connection opened successfully.
+2026-05-11 09:01:32.658 [INFO] [SQL] [T17] Opening SQL connection with connection string: Server=DESKTOP-9HOEMV3\SQLEXPRESS;Database=StockManagerLanDb;User ID=stockapp;Password=***;Integrated Security=False;MultipleActiveResultSets=False;Persist Security Info=False;Connect Timeout=15;Encrypt=False;TrustServerCertificate=True;
+2026-05-11 09:01:32.658 [INFO] [SQL] [T17] SQL connection opened successfully.
+2026-05-11 09:01:32.658 [INFO] [SQL] [T14] Opening SQL connection with connection string: Server=DESKTOP-9HOEMV3\SQLEXPRESS;Database=StockManagerLanDb;User ID=stockapp;Password=***;Integrated Security=False;MultipleActiveResultSets=False;Persist Security Info=False;Connect Timeout=15;Encrypt=False;TrustServerCertificate=True;
+2026-05-11 09:01:32.658 [INFO] [SQL] [T14] SQL connection opened successfully.
+2026-05-11 09:01:32.674 [INFO] [SQL] [T14] Opening SQL connection with connection string: Server=DESKTOP-9HOEMV3\SQLEXPRESS;Database=StockManagerLanDb;User ID=stockapp;Password=***;Integrated Security=False;MultipleActiveResultSets=False;Persist Security Info=False;Connect Timeout=15;Encrypt=False;TrustServerCertificate=True;
+2026-05-11 09:01:32.674 [INFO] [SQL] [T14] SQL connection opened successfully.
+2026-05-11 09:01:56.850 [INFO] [SQL] [T14] Opening SQL connection with connection string: Server=DESKTOP-9HOEMV3\SQLEXPRESS;Database=StockManagerLanDb;User ID=stockapp;Password=***;Integrated Security=False;MultipleActiveResultSets=False;Persist Security Info=False;Connect Timeout=15;Encrypt=False;TrustServerCertificate=True;
+2026-05-11 09:01:56.850 [INFO] [SQL] [T14] SQL connection opened successfully.
+2026-05-11 09:01:56.850 [INFO] [SQL] [T14] Opening SQL connection with connection string: Server=DESKTOP-9HOEMV3\SQLEXPRESS;Database=StockManagerLanDb;User ID=stockapp;Password=***;Integrated Security=False;MultipleActiveResultSets=False;Persist Security Info=False;Connect Timeout=15;Encrypt=False;TrustServerCertificate=True;
+2026-05-11 09:01:56.850 [INFO] [SQL] [T14] SQL connection opened successfully.
+2026-05-11 09:02:03.984 [INFO] [SQL] [T14] Opening SQL connection with connection string: Server=DESKTOP-9HOEMV3\SQLEXPRESS;Database=StockManagerLanDb;User ID=stockapp;Password=***;Integrated Security=False;MultipleActiveResultSets=False;Persist Security Info=False;Connect Timeout=15;Encrypt=False;TrustServerCertificate=True;
+2026-05-11 09:02:03.984 [INFO] [SQL] [T14] SQL connection opened successfully.
+2026-05-11 09:05:53.980 [INFO] [LOGIN] [T16] Login attempt for username 'admin'.
+2026-05-11 09:05:53.980 [INFO] [SQL] [T16] Opening SQL connection with connection string: Server=DESKTOP-9HOEMV3\SQLEXPRESS;Database=StockManagerLanDb;User ID=stockapp;Password=***;Integrated Security=False;MultipleActiveResultSets=False;Persist Security Info=False;Connect Timeout=15;Encrypt=False;TrustServerCertificate=True;
+2026-05-11 09:05:53.980 [INFO] [SQL] [T16] SQL connection opened successfully.
+2026-05-11 09:05:54.043 [INFO] [LOGIN] [T16] Login succeeded for username 'admin'.
+2026-05-11 09:05:54.277 [INFO] [SQL] [T16] Opening SQL connection with connection string: Server=DESKTOP-9HOEMV3\SQLEXPRESS;Database=StockManagerLanDb;User ID=stockapp;Password=***;Integrated Security=False;MultipleActiveResultSets=False;Persist Security Info=False;Connect Timeout=15;Encrypt=False;TrustServerCertificate=True;
+2026-05-11 09:05:54.277 [INFO] [SQL] [T16] SQL connection opened successfully.
+2026-05-11 09:05:54.277 [INFO] [SQL] [T16] Opening SQL connection with connection string: Server=DESKTOP-9HOEMV3\SQLEXPRESS;Database=StockManagerLanDb;User ID=stockapp;Password=***;Integrated Security=False;MultipleActiveResultSets=False;Persist Security Info=False;Connect Timeout=15;Encrypt=False;TrustServerCertificate=True;
+2026-05-11 09:05:54.277 [INFO] [SQL] [T16] SQL connection opened successfully.
+2026-05-11 09:05:54.324 [INFO] [SQL] [T16] Opening SQL connection with connection string: Server=DESKTOP-9HOEMV3\SQLEXPRESS;Database=StockManagerLanDb;User ID=stockapp;Password=***;Integrated Security=False;MultipleActiveResultSets=False;Persist Security Info=False;Connect Timeout=15;Encrypt=False;TrustServerCertificate=True;
+2026-05-11 09:05:54.339 [INFO] [SQL] [T16] SQL connection opened successfully.
+2026-05-11 09:05:54.386 [INFO] [SQL] [T16] Opening SQL connection with connection string: Server=DESKTOP-9HOEMV3\SQLEXPRESS;Database=StockManagerLanDb;User ID=stockapp;Password=***;Integrated Security=False;MultipleActiveResultSets=False;Persist Security Info=False;Connect Timeout=15;Encrypt=False;TrustServerCertificate=True;
+2026-05-11 09:05:54.386 [INFO] [SQL] [T16] SQL connection opened successfully.
+2026-05-11 09:05:54.418 [INFO] [SQL] [T20] Opening SQL connection with connection string: Server=DESKTOP-9HOEMV3\SQLEXPRESS;Database=StockManagerLanDb;User ID=stockapp;Password=***;Integrated Security=False;MultipleActiveResultSets=False;Persist Security Info=False;Connect Timeout=15;Encrypt=False;TrustServerCertificate=True;
+2026-05-11 09:05:54.418 [INFO] [SQL] [T20] SQL connection opened successfully.
+2026-05-11 09:05:54.433 [INFO] [SQL] [T20] Opening SQL connection with connection string: Server=DESKTOP-9HOEMV3\SQLEXPRESS;Database=StockManagerLanDb;User ID=stockapp;Password=***;Integrated Security=False;MultipleActiveResultSets=False;Persist Security Info=False;Connect Timeout=15;Encrypt=False;TrustServerCertificate=True;
+2026-05-11 09:05:54.433 [INFO] [SQL] [T20] SQL connection opened successfully.
+2026-05-11 09:05:54.449 [INFO] [SQL] [T16] Opening SQL connection with connection string: Server=DESKTOP-9HOEMV3\SQLEXPRESS;Database=StockManagerLanDb;User ID=stockapp;Password=***;Integrated Security=False;MultipleActiveResultSets=False;Persist Security Info=False;Connect Timeout=15;Encrypt=False;TrustServerCertificate=True;
+2026-05-11 09:05:54.449 [INFO] [SQL] [T16] SQL connection opened successfully.
+2026-05-11 09:05:54.464 [INFO] [SQL] [T16] Opening SQL connection with connection string: Server=DESKTOP-9HOEMV3\SQLEXPRESS;Database=StockManagerLanDb;User ID=stockapp;Password=***;Integrated Security=False;MultipleActiveResultSets=False;Persist Security Info=False;Connect Timeout=15;Encrypt=False;TrustServerCertificate=True;
+2026-05-11 09:05:54.464 [INFO] [SQL] [T16] SQL connection opened successfully.
+2026-05-11 09:06:01.745 [INFO] [SQL] [T16] Opening SQL connection with connection string: Server=DESKTOP-9HOEMV3\SQLEXPRESS;Database=StockManagerLanDb;User ID=stockapp;Password=***;Integrated Security=False;MultipleActiveResultSets=False;Persist Security Info=False;Connect Timeout=15;Encrypt=False;TrustServerCertificate=True;
+2026-05-11 09:06:01.745 [INFO] [SQL] [T16] SQL connection opened successfully.
+2026-05-11 09:06:01.760 [INFO] [SQL] [T16] Opening SQL connection with connection string: Server=DESKTOP-9HOEMV3\SQLEXPRESS;Database=StockManagerLanDb;User ID=stockapp;Password=***;Integrated Security=False;MultipleActiveResultSets=False;Persist Security Info=False;Connect Timeout=15;Encrypt=False;TrustServerCertificate=True;
+2026-05-11 09:06:01.760 [INFO] [SQL] [T16] SQL connection opened successfully.
+2026-05-11 15:12:12.811 [INFO] [LOGIN] [T19] Login attempt for username 'admin'.
+2026-05-11 15:12:12.812 [INFO] [SQL] [T19] Opening SQL connection with connection string: Server=DESKTOP-9HOEMV3\SQLEXPRESS;Database=StockManagerLanDb;User ID=stockapp;Password=***;Integrated Security=False;MultipleActiveResultSets=False;Persist Security Info=False;Connect Timeout=15;Encrypt=False;TrustServerCertificate=True;
+2026-05-11 15:12:12.934 [INFO] [SQL] [T19] SQL connection opened successfully.
+2026-05-11 15:12:13.037 [INFO] [LOGIN] [T19] Login succeeded for username 'admin'.
+2026-05-11 15:12:13.343 [INFO] [SQL] [T19] Opening SQL connection with connection string: Server=DESKTOP-9HOEMV3\SQLEXPRESS;Database=StockManagerLanDb;User ID=stockapp;Password=***;Integrated Security=False;MultipleActiveResultSets=False;Persist Security Info=False;Connect Timeout=15;Encrypt=False;TrustServerCertificate=True;
+2026-05-11 15:12:13.343 [INFO] [SQL] [T19] SQL connection opened successfully.
+2026-05-11 15:12:13.347 [INFO] [SQL] [T19] Opening SQL connection with connection string: Server=DESKTOP-9HOEMV3\SQLEXPRESS;Database=StockManagerLanDb;User ID=stockapp;Password=***;Integrated Security=False;MultipleActiveResultSets=False;Persist Security Info=False;Connect Timeout=15;Encrypt=False;TrustServerCertificate=True;
+2026-05-11 15:12:13.349 [INFO] [SQL] [T19] SQL connection opened successfully.
+2026-05-11 15:12:13.456 [INFO] [SQL] [T19] Opening SQL connection with connection string: Server=DESKTOP-9HOEMV3\SQLEXPRESS;Database=StockManagerLanDb;User ID=stockapp;Password=***;Integrated Security=False;MultipleActiveResultSets=False;Persist Security Info=False;Connect Timeout=15;Encrypt=False;TrustServerCertificate=True;
+2026-05-11 15:12:13.456 [INFO] [SQL] [T19] SQL connection opened successfully.
+2026-05-11 15:12:13.553 [INFO] [SQL] [T19] Opening SQL connection with connection string: Server=DESKTOP-9HOEMV3\SQLEXPRESS;Database=StockManagerLanDb;User ID=stockapp;Password=***;Integrated Security=False;MultipleActiveResultSets=False;Persist Security Info=False;Connect Timeout=15;Encrypt=False;TrustServerCertificate=True;
+2026-05-11 15:12:13.554 [INFO] [SQL] [T19] SQL connection opened successfully.
+2026-05-11 15:12:13.577 [INFO] [SQL] [T22] Opening SQL connection with connection string: Server=DESKTOP-9HOEMV3\SQLEXPRESS;Database=StockManagerLanDb;User ID=stockapp;Password=***;Integrated Security=False;MultipleActiveResultSets=False;Persist Security Info=False;Connect Timeout=15;Encrypt=False;TrustServerCertificate=True;
+2026-05-11 15:12:13.578 [INFO] [SQL] [T22] SQL connection opened successfully.
+2026-05-11 15:12:13.613 [INFO] [SQL] [T22] Opening SQL connection with connection string: Server=DESKTOP-9HOEMV3\SQLEXPRESS;Database=StockManagerLanDb;User ID=stockapp;Password=***;Integrated Security=False;MultipleActiveResultSets=False;Persist Security Info=False;Connect Timeout=15;Encrypt=False;TrustServerCertificate=True;
+2026-05-11 15:12:13.613 [INFO] [SQL] [T22] SQL connection opened successfully.
+2026-05-11 15:12:13.621 [INFO] [SQL] [T19] Opening SQL connection with connection string: Server=DESKTOP-9HOEMV3\SQLEXPRESS;Database=StockManagerLanDb;User ID=stockapp;Password=***;Integrated Security=False;MultipleActiveResultSets=False;Persist Security Info=False;Connect Timeout=15;Encrypt=False;TrustServerCertificate=True;
+2026-05-11 15:12:13.621 [INFO] [SQL] [T19] SQL connection opened successfully.
+2026-05-11 15:12:13.638 [INFO] [SQL] [T19] Opening SQL connection with connection string: Server=DESKTOP-9HOEMV3\SQLEXPRESS;Database=StockManagerLanDb;User ID=stockapp;Password=***;Integrated Security=False;MultipleActiveResultSets=False;Persist Security Info=False;Connect Timeout=15;Encrypt=False;TrustServerCertificate=True;
+2026-05-11 15:12:13.639 [INFO] [SQL] [T19] SQL connection opened successfully.

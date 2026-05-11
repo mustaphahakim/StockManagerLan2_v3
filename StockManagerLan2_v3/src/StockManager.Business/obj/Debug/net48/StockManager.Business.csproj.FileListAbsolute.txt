@@ -1,0 +1,17 @@
+C:\Users\IEP EULMA\Desktop\StockManagerLan2_v3\src\StockManager.Business\bin\Debug\net48\StockManager.Business.dll
+C:\Users\IEP EULMA\Desktop\StockManagerLan2_v3\src\StockManager.Business\bin\Debug\net48\StockManager.Business.pdb
+C:\Users\IEP EULMA\Desktop\StockManagerLan2_v3\src\StockManager.Business\bin\Debug\net48\System.Configuration.ConfigurationManager.dll
+C:\Users\IEP EULMA\Desktop\StockManagerLan2_v3\src\StockManager.Business\bin\Debug\net48\StockManager.Common.dll
+C:\Users\IEP EULMA\Desktop\StockManagerLan2_v3\src\StockManager.Business\bin\Debug\net48\StockManager.Data.dll
+C:\Users\IEP EULMA\Desktop\StockManagerLan2_v3\src\StockManager.Business\bin\Debug\net48\StockManager.Models.dll
+C:\Users\IEP EULMA\Desktop\StockManagerLan2_v3\src\StockManager.Business\bin\Debug\net48\StockManager.Common.pdb
+C:\Users\IEP EULMA\Desktop\StockManagerLan2_v3\src\StockManager.Business\bin\Debug\net48\StockManager.Data.pdb
+C:\Users\IEP EULMA\Desktop\StockManagerLan2_v3\src\StockManager.Business\bin\Debug\net48\StockManager.Models.pdb
+C:\Users\IEP EULMA\Desktop\StockManagerLan2_v3\src\StockManager.Business\obj\Debug\net48\StockManager.Business.csproj.AssemblyReference.cache
+C:\Users\IEP EULMA\Desktop\StockManagerLan2_v3\src\StockManager.Business\obj\Debug\net48\StockManager.Business.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\IEP EULMA\Desktop\StockManagerLan2_v3\src\StockManager.Business\obj\Debug\net48\StockManager.Business.AssemblyInfoInputs.cache
+C:\Users\IEP EULMA\Desktop\StockManagerLan2_v3\src\StockManager.Business\obj\Debug\net48\StockManager.Business.AssemblyInfo.cs
+C:\Users\IEP EULMA\Desktop\StockManagerLan2_v3\src\StockManager.Business\obj\Debug\net48\StockManager.Business.csproj.CoreCompileInputs.cache
+C:\Users\IEP EULMA\Desktop\StockManagerLan2_v3\src\StockManager.Business\obj\Debug\net48\StockMan.E0530389.Up2Date
+C:\Users\IEP EULMA\Desktop\StockManagerLan2_v3\src\StockManager.Business\obj\Debug\net48\StockManager.Business.dll
+C:\Users\IEP EULMA\Desktop\StockManagerLan2_v3\src\StockManager.Business\obj\Debug\net48\StockManager.Business.pdb

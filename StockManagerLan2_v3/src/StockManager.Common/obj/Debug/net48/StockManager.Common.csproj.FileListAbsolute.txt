@@ -1,0 +1,11 @@
+C:\Users\IEP EULMA\Desktop\StockManagerLan2_v3\src\StockManager.Common\bin\Debug\net48\StockManager.Common.dll
+C:\Users\IEP EULMA\Desktop\StockManagerLan2_v3\src\StockManager.Common\bin\Debug\net48\StockManager.Common.pdb
+C:\Users\IEP EULMA\Desktop\StockManagerLan2_v3\src\StockManager.Common\bin\Debug\net48\System.Configuration.ConfigurationManager.dll
+C:\Users\IEP EULMA\Desktop\StockManagerLan2_v3\src\StockManager.Common\obj\Debug\net48\StockManager.Common.csproj.AssemblyReference.cache
+C:\Users\IEP EULMA\Desktop\StockManagerLan2_v3\src\StockManager.Common\obj\Debug\net48\StockManager.Common.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\IEP EULMA\Desktop\StockManagerLan2_v3\src\StockManager.Common\obj\Debug\net48\StockManager.Common.AssemblyInfoInputs.cache
+C:\Users\IEP EULMA\Desktop\StockManagerLan2_v3\src\StockManager.Common\obj\Debug\net48\StockManager.Common.AssemblyInfo.cs
+C:\Users\IEP EULMA\Desktop\StockManagerLan2_v3\src\StockManager.Common\obj\Debug\net48\StockManager.Common.csproj.CoreCompileInputs.cache
+C:\Users\IEP EULMA\Desktop\StockManagerLan2_v3\src\StockManager.Common\obj\Debug\net48\StockMan.ABDB44C8.Up2Date
+C:\Users\IEP EULMA\Desktop\StockManagerLan2_v3\src\StockManager.Common\obj\Debug\net48\StockManager.Common.dll
+C:\Users\IEP EULMA\Desktop\StockManagerLan2_v3\src\StockManager.Common\obj\Debug\net48\StockManager.Common.pdb

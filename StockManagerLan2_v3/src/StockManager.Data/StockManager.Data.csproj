@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <RootNamespace>StockManager.Data</RootNamespace>
+    <AssemblyName>StockManager.Data</AssemblyName>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\StockManager.Common\StockManager.Common.csproj" />
+    <ProjectReference Include="..\StockManager.Models\StockManager.Models.csproj" />
+  </ItemGroup>
+</Project>
